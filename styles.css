@@ -87,7 +87,7 @@ h1, h2, h3, h4 {
 .portal::before {
   content: "";
   position: absolute; inset: 0;
-  background: url("hero-image-desktop.PNG") center/cover no-repeat;
+  background: url("hero-image-desktop.png") center/cover no-repeat;
   filter: contrast(1.05) saturate(0.5);
   z-index: 0;
 }
@@ -278,7 +278,7 @@ h1, h2, h3, h4 {
 
 .hero-bg {
   position: absolute; inset: 0;
-  background: url("hero-image-desktop.PNG") center/cover no-repeat;
+  background: url("hero-image-desktop.png") center/cover no-repeat;
   filter: contrast(1.08) saturate(0.45);
   transform: scale(1.04);
   animation: slowZoom 22s ease-in-out infinite alternate;
@@ -980,10 +980,10 @@ textarea { resize: vertical; min-height: 100px; }
   .portal-inner { grid-template-columns: 1fr; gap: 2rem; }
   .portal-meta { align-items: flex-start; text-align: left; }
   /* Mobile portal image; desktop uses hero-image-desktop */
-  .portal::before { background-image: url("mobile-hero-image.JPEG"); }
+  .portal::before { background-image: url("mobile-hero-image.jpeg"); }
   .hero { padding: 0 1.5rem 2.5rem; }
   /* Mobile hero image; desktop uses hero-image-desktop */
-  .hero-bg { background-image: url("mobile-hero-image.JPEG"); }
+  .hero-bg { background-image: url("mobile-hero-image.jpeg"); }
   .hero-content { grid-template-columns: 1fr; gap: 2rem; }
   .hero-meta { align-items: flex-start; text-align: left; }
   .manifesto { grid-template-columns: 1fr; gap: 2rem; }
