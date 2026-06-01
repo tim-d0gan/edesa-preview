@@ -381,7 +381,7 @@ h1, h2, h3, h4 {
 .btn-dark.btn-primary:hover { background: transparent; color: var(--black); }
 
 /* ---------- SECTIONS ---------- */
-section { padding: 9rem 2.5rem; position: relative; }
+section { padding: 6.5rem 2.5rem; position: relative; }
 
 .section-light { background: var(--paper); color: var(--ink); }
 .section-light h1, .section-light h2, .section-light h3, .section-light h4 { color: var(--ink); }
@@ -761,7 +761,7 @@ section { padding: 9rem 2.5rem; position: relative; }
 /* ---------- BIG STATEMENT ---------- */
 .statement {
   text-align: left;
-  padding: 12rem 2.5rem;
+  padding: 8rem 2.5rem;
   border-top: 1px solid var(--line);
   border-bottom: 1px solid var(--line);
   max-width: 1500px;
@@ -974,7 +974,8 @@ textarea { resize: vertical; min-height: 100px; }
     gap: 1.4rem;
     border-bottom: 1px solid var(--line);
   }
-  section { padding: 5rem 1.5rem; }
+  section { padding: 3.5rem 1.5rem; }
+  .statement { padding: 5rem 1.5rem; }
   .portal { padding: 2rem 1.5rem 2.5rem; }
   .portal-top { left: 1.5rem; right: 1.5rem; top: 1.5rem; }
   .portal-inner { grid-template-columns: 1fr; gap: 2rem; }
