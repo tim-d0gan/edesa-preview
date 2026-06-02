@@ -19,6 +19,40 @@ if (toggle && links) {
   );
 }
 
+// Landing portal: first scroll / swipe acts like clicking "Enter"
+const portal = document.querySelector('.portal');
+const enterBtn = document.querySelector('.enter-btn');
+if (portal && enterBtn) {
+  const enterDest = enterBtn.getAttribute('href');
+  let triggered = false;
+
+  const enter = () => {
+    if (triggered) return;
+    triggered = true;
+    window.location.href = enterDest;
+  };
+
+  // Desktop: mouse wheel / trackpad scroll down
+  window.addEventListener('wheel', e => {
+    if (e.deltaY > 0) enter();
+  }, { passive: true });
+
+  // Desktop: keyboard (down arrow, page down, space)
+  window.addEventListener('keydown', e => {
+    if (['ArrowDown', 'PageDown', ' ', 'Spacebar'].includes(e.key)) enter();
+  });
+
+  // Mobile: swipe up (scrolling down) past a small threshold
+  let touchStartY = null;
+  window.addEventListener('touchstart', e => {
+    touchStartY = e.touches[0].clientY;
+  }, { passive: true });
+  window.addEventListener('touchmove', e => {
+    if (touchStartY === null) return;
+    if (touchStartY - e.touches[0].clientY > 30) enter();
+  }, { passive: true });
+}
+
 // Reveal on scroll
 const io = new IntersectionObserver(
   entries => entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('in'); }),
