@@ -75,13 +75,27 @@ h1, h2, h3, h4 {
 
 /* ---------- ENTRY / PORTAL ---------- */
 .portal {
-  min-height: 100vh;
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
   display: grid;
   grid-template-columns: 1fr;
   align-items: end;
-  position: relative;
   overflow: hidden;
   padding: 3rem 3rem 3.5rem;
+  transition: opacity 0.7s ease, visibility 0.7s ease;
+}
+
+/* Overlay dismissed after Enter */
+.portal.portal--hidden {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+}
+
+/* Lock page scroll while the Enter overlay is showing */
+body.portal-open {
+  overflow: hidden;
 }
 
 .portal::before {

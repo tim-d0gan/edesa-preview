@@ -19,27 +19,35 @@ if (toggle && links) {
   );
 }
 
-// Landing portal: first scroll / swipe acts like clicking "Enter"
-const portal = document.querySelector('.portal');
+// Landing portal: overlay on top of the page. Enter / first scroll / swipe
+// dismisses it in place (no navigation) revealing the content beneath.
+const portal = document.getElementById('portal');
 const enterBtn = document.querySelector('.enter-btn');
-if (portal && enterBtn) {
-  const enterDest = enterBtn.getAttribute('href');
+if (portal) {
+  document.body.classList.add('portal-open');
   let triggered = false;
 
   const enter = () => {
     if (triggered) return;
     triggered = true;
-    window.location.href = enterDest;
+    portal.classList.add('portal--hidden');
+    document.body.classList.remove('portal-open');
+    // Remove from the DOM once the fade finishes so it can't intercept input.
+    portal.addEventListener('transitionend', () => portal.remove(), { once: true });
   };
+
+  if (enterBtn) {
+    enterBtn.addEventListener('click', e => { e.preventDefault(); enter(); });
+  }
 
   // Desktop: mouse wheel / trackpad scroll down
   window.addEventListener('wheel', e => {
     if (e.deltaY > 0) enter();
   }, { passive: true });
 
-  // Desktop: keyboard (down arrow, page down, space)
+  // Desktop: keyboard (down arrow, page down, space, enter)
   window.addEventListener('keydown', e => {
-    if (['ArrowDown', 'PageDown', ' ', 'Spacebar'].includes(e.key)) enter();
+    if (['ArrowDown', 'PageDown', ' ', 'Spacebar', 'Enter'].includes(e.key)) enter();
   });
 
   // Mobile: swipe up (scrolling down) past a small threshold
