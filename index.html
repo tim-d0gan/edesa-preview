@@ -6,190 +6,164 @@
   <title>Edesa — Barbering Atelier · Campbellfield</title>
   <meta name="description" content="Edesa is a barbering atelier in Campbellfield, Melbourne. Signature cuts, beard work and restyles by appointment." />
   <link rel="canonical" href="https://edesastudio.com/" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800&family=Space+Grotesk:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="preload" href="fonts/texgyreheros-bold.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <!-- ENTER OVERLAY -->
-  <div class="portal" id="portal">
-    <div class="portal-grain"></div>
-
-    <div class="portal-inner">
-      <h1 class="portal-mark">Edesa</h1>
-      <div class="portal-meta">
-        <p>For the considered cut.<br />Melbourne.</p>
-        <a href="#top" class="enter-btn">Enter</a>
-      </div>
-    </div>
-  </div>
-
   <span id="top"></span>
 
-  <nav class="nav">
-    <a href="#top" class="nav-logo">Edesa</a>
-    <span class="nav-center"></span>
-    <button class="nav-toggle" aria-label="Menu"><span></span><span></span><span></span></button>
-    <ul class="nav-links">
-      <li><a href="#index">Services</a></li>
-      <li><a href="#visit">Visit</a></li>
-      <li><a href="https://www.fresha.com/en-GB/providers/" target="_blank" rel="noopener" class="nav-cta">Book</a></li>
-    </ul>
-  </nav>
-
-  <!-- HERO -->
-  <header class="hero">
-    <div class="hero-bg"></div>
-    <div class="hero-overlay"></div>
-    <div class="hero-grain"></div>
-
-    <div class="hero-content">
-      <div>
-        <p class="hero-eyebrow" style="opacity:0;">Barbershop · Grooming Atelier</p>
-        <h1 style="opacity:0;">The art of the <em>cut</em>,<br />unhurried.</h1>
-        <p style="opacity:0;">A quiet room, a sharp blade, and a hundred years of barbering tradition — refined for the way men live now.</p>
-      </div>
-      <div class="hero-meta"></div>
+  <header class="nav">
+    <div class="nav-inner container">
+      <a href="#top" class="nav-logo">Edesa</a>
+      <nav class="nav-links" id="nav-links">
+        <a href="#services">Prices</a>
+        <a href="#visit">Contact</a>
+        <a href="https://www.fresha.com/en-GB/providers/" target="_blank" rel="noopener" class="nav-book">Book</a>
+      </nav>
+      <button class="nav-toggle" aria-label="Menu" aria-expanded="false" aria-controls="nav-links"><span></span><span></span></button>
     </div>
   </header>
 
-  <!-- MANIFESTO -->
-  <section id="manifesto" class="section-light">
-    <div class="manifesto reveal">
-      <div class="manifesto-label">
-        <div class="manifesto-img grain tint" style="background-image:url('edesa-display-visual.png')"></div>
+  <main>
+    <!-- HERO -->
+    <section class="hero container">
+      <h1 class="wordmark hero-mark">Edesa</h1>
+
+      <div class="hero-grid">
+        <div class="hero-photo">
+          <img src="edesa-display-visual.png" alt="Inside the Edesa studio" />
+        </div>
+
+        <div class="hero-copy">
+          <h2 class="stack">The art<br />of the cut,<br />unhurried.</h2>
+          <div class="hero-text">
+            <p class="caps">Edesa is a barbering atelier in Campbellfield, Melbourne. Signature cuts, beard work and restyles by appointment.</p>
+            <p>A quiet room, a sharp blade, and a hundred years of barbering tradition — refined for the way men live now.</p>
+            <a href="https://www.fresha.com/en-GB/providers/" target="_blank" rel="noopener" class="btn">Book <span aria-hidden="true">→</span></a>
+          </div>
+        </div>
       </div>
-      <div>
-        <h2>Designed around the chair, not around the trend.</h2>
-        <p>Edesa operates as a studio. Six chairs, a quiet room, and a brief that begins with the person and ends with the line.</p>
-        <p>We work slowly, by appointment, with the same precision a gallery applies to a wall.</p>
-        <a href="https://www.fresha.com/en-GB/providers/" target="_blank" rel="noopener" class="btn btn-dark btn-primary" style="margin-top: 1.5rem;">Book Appointment</a>
-      </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- INDEX / SERVICES -->
-  <section id="index" class="section-light">
-    <div class="index-head reveal" style="margin-bottom: 4rem;">
-      <h2>The Index.</h2>
-      <p>Five services. Each by appointment. Each finished with the same care.</p>
-    </div>
+    <!-- STUDIO -->
+    <section id="studio" class="studio"><div class="container">
+      <div class="studio-grid">
+        <div class="studio-copy">
+          <h2 class="heading">Our Studio</h2>
+          <div class="studio-text">
+            <p class="caps">Designed around the chair, not around the trend. Six chairs, a quiet room, and a brief that begins with the person and ends with the line.</p>
+            <p>We work slowly, by appointment, with the same precision a gallery applies to a wall.</p>
+            <a href="#visit" class="btn">Visit <span aria-hidden="true">→</span></a>
+          </div>
+        </div>
 
-    <div class="index reveal">
-      <a class="index-row">
-        <h3>Signature Haircut</h3>
-        <span class="desc">Consultation, scissor and clipper, finish.</span>
-        <span class="duration">45 min</span>
-        <span class="price">$55</span>
-      </a>
-      <a class="index-row">
-        <h3>Hair &amp; Beard</h3>
-        <span class="desc">Signature cut paired with a shaped beard service.</span>
-        <span class="duration">60 min</span>
-        <span class="price">$65</span>
-      </a>
-      <a class="index-row">
-        <h3>Scissor Cut &amp; Style</h3>
-        <span class="desc">Full scissor cut, tailored finish and styling.</span>
-        <span class="duration">60 min</span>
-        <span class="price">$60</span>
-      </a>
-      <a class="index-row">
-        <h3>Beard Trim</h3>
-        <span class="desc">Shaped, lined and tidied with a clean finish.</span>
-        <span class="duration">30 min</span>
-        <span class="price">$20</span>
-      </a>
-      <a class="index-row">
-        <h3>Long to Short Restyle</h3>
-        <span class="desc">A considered transformation from long to short.</span>
-        <span class="duration">60 min</span>
-        <span class="price">$60</span>
-      </a>
-    </div>
-    <div class="index-foot reveal">
-      <a href="https://www.fresha.com/en-GB/providers/" target="_blank" rel="noopener" class="btn btn-dark btn-primary">Book Appointment</a>
-    </div>
-  </section>
-
-  <!-- GALLERY — temporarily hidden ("A room built to slow you down" section)
-  <section id="gallery">
-    <div class="team-head reveal" style="margin-bottom: 5rem;">
-      <div>
-        <h2>A room built to slow you down.</h2>
-        <p>Concrete, steel, paper. No mirrors larger than necessary. The architecture is the brief.</p>
+        <div class="studio-photo">
+          <img src="mobile-hero-image.jpeg" alt="The Edesa studio" />
+        </div>
       </div>
     </div>
+    </section>
 
-    <div class="gallery reveal">
-      <div class="g-item g-1 grain tint" style="background-image:url('https://images.unsplash.com/photo-1505761671935-60b3a7427bad?auto=format&fit=crop&w=1600&q=80')"></div>
-      <div class="g-item g-2 grain tint" style="background-image:url('https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1200&q=80')"></div>
-      <div class="g-item g-3 grain tint" style="background-image:url('https://images.unsplash.com/photo-1481026469463-66327c86e544?auto=format&fit=crop&w=1200&q=80')"></div>
-      <div class="g-item g-4 grain tint" style="background-image:url('https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&w=1600&q=80')"></div>
-    </div>
-  </section>
-  -->
+    <!-- PRICES -->
+    <section id="services" class="prices"><div class="container">
+      <div class="prices-grid">
+        <div class="prices-list">
+          <h2 class="heading">Prices</h2>
 
-  <!-- INSTAGRAM CAROUSEL -->
-  <section class="section-light">
-    <div class="carousel-head reveal">
-      <h2>Latest from the studio.</h2>
-    </div>
+          <ul class="accordion">
+            <li class="acc-item">
+              <button class="acc-trigger" aria-expanded="false">
+                <span class="acc-name">Signature Haircut</span>
+                <span class="acc-meta"><span class="acc-price">$55</span><span class="acc-icon" aria-hidden="true"></span></span>
+              </button>
+              <div class="acc-panel"><div class="acc-body">
+                <p>Consultation, scissor and clipper, finish.</p>
+                <span class="acc-duration">45 min</span>
+              </div></div>
+            </li>
+            <li class="acc-item">
+              <button class="acc-trigger" aria-expanded="false">
+                <span class="acc-name">Hair &amp; Beard</span>
+                <span class="acc-meta"><span class="acc-price">$65</span><span class="acc-icon" aria-hidden="true"></span></span>
+              </button>
+              <div class="acc-panel"><div class="acc-body">
+                <p>Signature cut paired with a shaped beard service.</p>
+                <span class="acc-duration">60 min</span>
+              </div></div>
+            </li>
+            <li class="acc-item">
+              <button class="acc-trigger" aria-expanded="false">
+                <span class="acc-name">Scissor Cut &amp; Style</span>
+                <span class="acc-meta"><span class="acc-price">$60</span><span class="acc-icon" aria-hidden="true"></span></span>
+              </button>
+              <div class="acc-panel"><div class="acc-body">
+                <p>Full scissor cut, tailored finish and styling.</p>
+                <span class="acc-duration">60 min</span>
+              </div></div>
+            </li>
+            <li class="acc-item">
+              <button class="acc-trigger" aria-expanded="false">
+                <span class="acc-name">Beard Trim</span>
+                <span class="acc-meta"><span class="acc-price">$20</span><span class="acc-icon" aria-hidden="true"></span></span>
+              </button>
+              <div class="acc-panel"><div class="acc-body">
+                <p>Shaped, lined and tidied with a clean finish.</p>
+                <span class="acc-duration">30 min</span>
+              </div></div>
+            </li>
+            <li class="acc-item">
+              <button class="acc-trigger" aria-expanded="false">
+                <span class="acc-name">Long to Short Restyle</span>
+                <span class="acc-meta"><span class="acc-price">$60</span><span class="acc-icon" aria-hidden="true"></span></span>
+              </button>
+              <div class="acc-panel"><div class="acc-body">
+                <p>A considered transformation from long to short.</p>
+                <span class="acc-duration">60 min</span>
+              </div></div>
+            </li>
+          </ul>
 
-    <div class="carousel reveal">
-      <button class="carousel-btn prev" aria-label="Previous"><span></span></button>
-      <div class="carousel-track">
-        <div class="carousel-slide grain tint" style="background-image:url('carousel/c1.png')"></div>
-        <div class="carousel-slide grain tint" style="background-image:url('carousel/c2.png')"></div>
-        <div class="carousel-slide grain tint" style="background-image:url('carousel/c3.png')"></div>
-        <div class="carousel-slide grain tint" style="background-image:url('carousel/c4.png')"></div>
-        <div class="carousel-slide grain tint" style="background-image:url('carousel/c5.png')"></div>
-      </div>
-      <button class="carousel-btn next" aria-label="Next"><span></span></button>
-    </div>
+          <a href="https://www.fresha.com/en-GB/providers/" target="_blank" rel="noopener" class="btn">Book <span aria-hidden="true">→</span></a>
+        </div>
 
-    <div class="carousel-foot reveal">
-      <a href="https://www.instagram.com/edesastudio/" target="_blank" rel="noopener" class="btn btn-dark btn-primary">Follow Us Here</a>
-      <a href="https://www.fresha.com/en-GB/providers/" target="_blank" rel="noopener" class="btn btn-dark btn-primary">Book Appointment</a>
-    </div>
-  </section>
+        <div class="prices-photo">
+          <img src="carousel/c1.png" alt="Work from the Edesa studio" />
+        </div>
+      </div>
 
-  <!-- FOOTER / VISIT -->
-  <footer id="visit">
-    <div class="footer-grid">
-      <div class="footer-brand">
-        <h3>Edesa</h3>
-        <p>An atelier for the considered cut. By appointment.</p>
-      </div>
-      <div class="footer-col">
-        <h4>Visit</h4>
-        <ul>
-          <li>Shop 102 / 515 Cooper Street</li>
-          <li>Campbellfield VIC 3061</li>
-          <li>Australia</li>
-        </ul>
-      </div>
-      <div class="footer-col">
-        <h4>Hours</h4>
-        <ul>
-          <li>Wed — Fri · 12pm–9pm</li>
-          <li>Sat · 10am–4pm</li>
-          <li>Sun · 9am–2pm</li>
-        </ul>
-      </div>
-      <div class="footer-col">
-        <h4>Contact</h4>
-        <ul>
-          <li>+61 432 189 388</li>
-          <li>info@edesastudio.com</li>
-          <li><a href="https://www.fresha.com/en-GB/providers/" target="_blank" rel="noopener">Reserve</a></li>
-        </ul>
+      <!-- GALLERY -->
+      <div class="gallery">
+        <div class="g-wide"><img src="hero-image-desktop.png" alt="The Edesa studio" /></div>
+        <div class="g-tall"><img src="carousel/c2.png" alt="Work from the Edesa studio" /></div>
       </div>
     </div>
-    <div class="footer-bottom">
-      <span>© 2026 Edesa</span>
-      <span>Melbourne</span>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer id="visit" class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <p class="footer-address">Located at Shop 102 / 515 Cooper Street, Campbellfield VIC 3061.</p>
+        <a href="https://www.instagram.com/edesastudio/" target="_blank" rel="noopener" class="footer-handle">@edesastudio</a>
+      </div>
+
+      <div class="footer-info">
+        <div>
+          <h3>Hours</h3>
+          <p>Wed — Fri · 12pm–9pm<br />Sat · 10am–4pm<br />Sun · 9am–2pm</p>
+        </div>
+        <div>
+          <h3>Contact</h3>
+          <p><a href="tel:+61432189388">+61 432 189 388</a><br /><a href="mailto:info@edesastudio.com">info@edesastudio.com</a></p>
+        </div>
+        <div>
+          <h3>Book</h3>
+          <p><a href="https://www.fresha.com/en-GB/providers/" target="_blank" rel="noopener">Reserve on Fresha</a></p>
+        </div>
+      </div>
+
+      <p class="wordmark footer-mark">Edesa</p>
     </div>
   </footer>
 
