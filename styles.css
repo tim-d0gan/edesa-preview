@@ -199,7 +199,6 @@ p + p { margin-top: 1rem; }
     justify-content: space-between;
   }
   .hero-photo { aspect-ratio: auto; height: min(calc(393px + 36.1vw), 920px); }
-  .hero-photo img { object-position: left center; }
   .hero-copy { margin-top: 0; display: flex; flex-direction: column; justify-content: space-between; }
   .hero-text { margin-top: 3rem; }
   .heading, .stack { font-size: min(calc(12.9px + 1.68vw), 2.25rem); }
